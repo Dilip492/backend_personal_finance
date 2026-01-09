@@ -34,7 +34,7 @@ import {
     DeleteTrans
 
 } from "../controllers/finance.controller.js"
-import categoryModels from "../models/category.models.js";
+import categoryModels from "../models/Category.models.js";
 // const { getFinanceRecord } = require("../controllers/finance.controller")
 // import { getFinanceRecord } from "../controllers/finance.controller.js";
 // const { updateFinance } = require("../controllers/finance.controller")
