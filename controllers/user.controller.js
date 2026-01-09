@@ -11,7 +11,7 @@ import { OAuth2Client } from "google-auth-library";
 
 
 import dotenv from "dotenv"
-import userModels from "../models/user.models.js";
+// import userModels from "../models/user.models.js";
 dotenv.config()
 
 const client = new OAuth2Client(process.env.GOOGLE_CLIENT_ID);
