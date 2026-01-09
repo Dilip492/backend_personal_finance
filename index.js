@@ -17,7 +17,7 @@ import dotenv from 'dotenv'
 
 import userRoute from "./routes/user.route.js"
 import financeRoute from "./routes/finance.route.js"
-import paymentRoute from "./routes/Payment.route.js"
+import paymentRoute from "./routes/payment.route.js"
 import cardRoute from "./routes/card.route.js"
 import passport from "passport"
 
