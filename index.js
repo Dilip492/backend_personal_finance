@@ -15,10 +15,10 @@ import cookieParser from "cookie-parser"
 import Razorpay from "razorpay"
 import dotenv from 'dotenv'
 
-import userRoute from "./Routes/user.route.js"
-import financeRoute from "./Routes/finance.route.js"
-import paymentRoute from "./Routes/Payment.route.js"
-import cardRoute from "./Routes/card.route.js"
+import userRoute from "./routes/user.route.js"
+import financeRoute from "./routes/finance.route.js"
+import paymentRoute from "./routes/Payment.route.js"
+import cardRoute from "./routes/card.route.js"
 import passport from "passport"
 
 import { googleAuth } from "./controllers/user.controller.js"
